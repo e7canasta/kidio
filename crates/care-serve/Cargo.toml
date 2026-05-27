@@ -1,0 +1,20 @@
+[package]
+name = "care-serve"
+version = "0.1.0"
+edition = "2024"
+description = "Embedded xiu streaming server (RTSP/RTMP) for care-video"
+
+[dependencies]
+care-core = { path = "../care-core" }
+streamhub = { path = "../../deps/xiu/library/streamhub" }
+xrtsp = { path = "../../deps/xiu/protocol/rtsp" }
+rtmp = { path = "../../deps/xiu/protocol/rtmp" }
+commonlib = { path = "../../deps/xiu/library/common" }
+tokio = { version = "1", features = ["rt", "sync", "macros"] }
+async-trait = "0.1"
+bytes = "1"
+log = "0.4"
+thiserror = "2"
+
+[dev-dependencies]
+tokio = { version = "1", features = ["full"] }

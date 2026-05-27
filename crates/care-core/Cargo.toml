@@ -1,0 +1,16 @@
+[package]
+name = "care-core"
+version = "0.1.0"
+edition = "2024"
+description = "Shared kernel types and utilities for care-video"
+
+[dependencies]
+bytes = "1"
+serde = { version = "1", features = ["derive"] }
+thiserror = "2"
+toml = "0.8"
+log = "0.4"
+memchr = "2"
+
+[dev-dependencies]
+hex-literal = "0.4"

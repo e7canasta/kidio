@@ -1,0 +1,12 @@
+[package]
+name = "care-mux"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+care-core = { path = "../care-core" }
+bytes = "1"
+thiserror = "2"
+
+[dev-dependencies]
+hex-literal = "0.4"

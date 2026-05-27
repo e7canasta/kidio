@@ -1,0 +1,9 @@
+[stream]
+url = "rtsp://localhost:554/stream"
+stream_id = "default"
+mode = "passthrough"
+
+[serve]
+rtmp_port = 1935
+rtsp_port = 8554
+rtsp_path = "/care"

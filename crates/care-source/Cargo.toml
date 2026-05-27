@@ -1,0 +1,21 @@
+[package]
+name = "care-source"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+care-core = { path = "../care-core" }
+retina = "0.4"
+bytes = "1"
+tokio = { version = "1", features = ["rt", "sync", "macros", "time"] }
+futures = "0.3"
+url = "2"
+thiserror = "2"
+log = "0.4"
+
+[dev-dependencies]
+care-mux = { path = "../care-mux" }
+care-record = { path = "../care-record" }
+tokio = { version = "1", features = ["full"] }
+tempfile = "3"
+hex-literal = "0.4"
